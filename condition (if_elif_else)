@@ -1,0 +1,6 @@
+if [$name == "lex" ]; then
+echo"hello brother"
+  elif [$city == "lucknow" ]; then 
+echo"hello tom"
+  else 
+echo "who are you"
