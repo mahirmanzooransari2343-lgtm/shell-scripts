@@ -1,0 +1,4 @@
+#1/bin/bash
+
+read -p "enter your name" name
+echo "hello friend" $name
